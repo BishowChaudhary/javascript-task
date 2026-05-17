@@ -1,0 +1,37 @@
+.container{
+    border: 2px solid black;
+    
+    margin: auto;
+    position: relative; /* to set boundary for the absolute*/
+}
+
+.box{
+    border: 2px solid black;
+    height:100px;
+    width: 100px;
+}
+
+#box1{
+    position: relative;
+    top:30px;
+    right: -400px;
+
+}
+
+#box2{
+    position: absolute;
+    top: 30px;
+    right: 400px;
+}
+
+#box3{
+    position: fixed;/* with respect to body*/
+    top: 30px;
+    right: 450px;
+}
+#box4{
+    position: sticky;
+    top: 30px;
+    right: 450px;
+
+}

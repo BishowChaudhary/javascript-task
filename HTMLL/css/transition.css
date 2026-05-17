@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+.button{
+    border: 2px solid black;
+    transition-property: width;
+    transition-duration: 3s;
+    transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+
+}

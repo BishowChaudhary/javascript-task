@@ -1,0 +1,58 @@
+
+
+h2{
+    text-shadow: 2px 2px 4px yellow, -2px -2px 4px red;
+    border: 2px solid black; /* Add a border to the h2 element */
+    border-radius: 10px 20px 50px 60px; /* Add rounded corners to the border */
+    width: 30%; /* Set the width of the h2 element */
+    padding: 40px;
+    margin: 30px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+
+
+
+
+
+    /* DISPLAY PROPERTY */
+
+}
+   /* by default */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 
+heigh and width donot work in inline element but work in block element so we use display: block; */
+
+h1 {  display: block;
+display: inline-block; }
+
+a{
+    display: block;
+    width: 100px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    line-height: 50px; /* Center the text vertically */
+    text-decoration: none; /* Remove underline from the link */
+    display: inline-block;
+    overflow: hidden;
+}
+
+div{
+    border: 2px solid black;
+    display: inline-block;
+    width: 400px;
+    height: 400px;
+    background-color: lightgray;
+    padding: 10px;
+    overflow: auto;
+
+}
+
+
+  
+
+
